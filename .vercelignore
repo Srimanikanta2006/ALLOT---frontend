@@ -1,0 +1,11 @@
+.claude
+.scubiee
+.mcp.json
+.vercel
+.git
+.gitignore
+.env*
+AGENTS.md
+node_modules
+dist
+*.docx
